@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.venv/
+instance/
+
+# Node
+node_modules/
+dist/
+frontend/.env
+
+# VSCode & macOS
+.vscode/
+.DS_Store
+
+# Coverage / pytest
+htmlcov/
+.coverage
+.pytest_cache/
